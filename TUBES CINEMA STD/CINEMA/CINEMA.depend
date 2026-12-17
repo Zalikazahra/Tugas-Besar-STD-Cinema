@@ -1,0 +1,31 @@
+# depslib dependency file v1.0
+1796918290 source:e:\semester 55555\std\tubes cinema std\cinema\cinema.cpp
+	"CINEMA.h"
+	"TAMPILAN.h"
+
+1796918269 e:\semester 55555\std\tubes cinema std\cinema\cinema.h
+	<iostream>
+	<string>
+
+1796918329 source:e:\semester 55555\std\tubes cinema std\cinema\transaksi.cpp
+	<cstdlib>
+	"TRANSAKSI.h"
+	"TAMPILAN.h"
+
+1796918304 e:\semester 55555\std\tubes cinema std\cinema\transaksi.h
+	<iostream>
+	<string>
+
+1796918683 source:e:\semester 55555\std\tubes cinema std\cinema\main.cpp
+	<cstdlib>
+	<ctime>
+	"CINEMA.h"
+	"TRANSAKSI.h"
+	"TAMPILAN.h"
+
+1796918352 source:e:\semester 55555\std\tubes cinema std\cinema\tampilan.cpp
+	"tampilan.h"
+
+1796918340 e:\semester 55555\std\tubes cinema std\cinema\tampilan.h
+	<string>
+
